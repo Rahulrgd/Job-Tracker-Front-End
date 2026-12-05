@@ -44,3 +44,7 @@
 
 + Hint & Tips section allows you to learn about new way to bypass ATS, or how can you imporve your job hunt process.
 + Also creates a database of companies for you. Sometimes you are really interested in many company but totally forgets about them after few days.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
